@@ -42,7 +42,7 @@
         },
         {
           "question": "Où se déroulent les séances ?",
-          "answer": "[ Précisez la zone géographique et le ou les lieux : studio, domicile, extérieur. ]",
+          "answer": "Tous les cours en présentiel se déroulent au Fitness Park de Vitry-sur-Seine.",
           "open": false
         },
         {
